@@ -1,27 +1,39 @@
-# BookManagement
+# Book Management
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.11.
+A book management web application built with Angular 18, TypeScript, and NgRx for state management.
 
-## Development server
+## Technologies Used
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- **Framework:** Angular 18 (`@angular/core`, `@angular/router`, `@angular/forms`, `@angular/animations`)
+- **State Management:** NgRx (`@ngrx/store`, `@ngrx/effects`)
+- **Reactive Programming:** RxJS
+- **Language:** TypeScript 5.5
+- **Testing:** Jasmine & Karma
 
-## Code scaffolding
+## Project Structure
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- `src/app/` — Application modules, routing, and root component (`app.module.ts`, `app-routing.module.ts`, `app.component.*`)
+- `src/main.ts` — Application entry point
+- `src/styles.css` — Global styles
+- `angular.json` — Angular CLI configuration
+- `package.json` — Dependencies and npm scripts
 
-## Build
+## Getting Started
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm start
+   ```
+   Navigate to `http://localhost:4200/`.
+3. Build for production:
+   ```bash
+   npm run build
+   ```
+4. Run unit tests:
+   ```bash
+   npm test
+   ```
